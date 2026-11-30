@@ -1,0 +1,22 @@
+# Cupo Militar
+
+> Plataforma de preparación de oposiciones a Guardia Civil y Policía Nacional (Escala Básica) con tests explicados, simulacros como el examen oficial y temario. También prepara a militares de Tropa y Marinería para la Permanencia, los ascensos (Cabo, Cabo 1º, Cabo Mayor) y el cupo militar reservado en Guardia Civil, Policía Nacional y Vigilancia Aduanera. Cupo Militar es un producto de Guardián de Datos SL (España).
+
+## Qué ofrece
+- Tests con cada respuesta explicada y repaso de fallos.
+- Simulacros con el formato del examen oficial.
+- Temario de Guardia Civil y de Policía Nacional.
+- Para militares: Permanencia, ascensos, baremo y cupo reservado.
+- Prueba gratis sin registrarte.
+
+## Planes
+- Plan Oposición (Guardia Civil y Policía Nacional): 4,99 €/mes o 39 €/año.
+- Plan Completo (añade Permanencia y ascensos): 79 €/año, con precio fundador de 49 €/año para las primeras plazas.
+
+## Páginas principales
+- [Inicio](https://www.cupomilitar.es/): qué es Cupo Militar y sus planes.
+- [Test Guardia Civil gratis](https://www.cupomilitar.es/test-guardia-civil.html): 10 preguntas con corrección y explicación.
+- [Test Policía Nacional gratis](https://www.cupomilitar.es/test-policia-nacional.html): 10 preguntas de Escala Básica con explicación.
+- [Convocatorias](https://www.cupomilitar.es/convocatorias.html): convocatorias con cupo militar, Permanencia y Cabo 1º, y calculadora de cupo.
+- [Blog](https://www.cupomilitar.es/blog/): guías sobre cupo militar, Permanencia, ascensos y oposición a Guardia Civil y Policía Nacional.
+- [Acceso a la plataforma](https://portal.cupomilitar.es/login)

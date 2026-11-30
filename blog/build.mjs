@@ -54,7 +54,7 @@ function paginaArticulo(a) {
   const url = `${SITE}/blog/${a.slug}.html`;
   const img = `${SITE}/blog/img/${a.slug}.webp`;
   const ld = {
-    '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description,
+    '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.seoDescription || a.description,
     image: img, datePublished: a.date, dateModified: a.date,
     author: { '@type': 'Organization', name: 'Cupo Militar' }, publisher: { '@type': 'Organization', name: 'Cupo Militar' },
     mainEntityOfPage: url,
@@ -64,13 +64,13 @@ function paginaArticulo(a) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(a.title)} | Cupo Militar</title>
-<meta name="description" content="${esc(a.description)}">
+<title>${esc(a.seoTitle || `${a.title} | Cupo Militar`)}</title>
+<meta name="description" content="${esc(a.seoDescription || a.description)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cupo Militar">
 <meta property="og:title" content="${esc(a.title)}">
-<meta property="og:description" content="${esc(a.description)}">
+<meta property="og:description" content="${esc(a.seoDescription || a.description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${img}">
 <meta property="og:locale" content="es_ES">
@@ -114,7 +114,7 @@ for (const a of publicados) fs.writeFileSync(path.join(BLOG, `${a.slug}.html`), 
 // Listado del blog (más reciente primero)
 const todos = [...manuales.map((m) => ({ ...m })), ...publicados].sort((x, y) => (y.date > x.date ? 1 : y.date < x.date ? -1 : 0));
 const tarjetas = todos.map((p) => `  <a class="post-card" href="${p.slug}.html">
-${p.imageAlt ? `    <img class="thumb" src="img/${p.slug}.webp" alt="" width="1600" height="893" loading="lazy">\n` : ''}    <div class="fecha">${fechaLarga(p.date)} · ${esc(p.category)}</div>
+${p.imageAlt ? `    <img class="thumb" src="img/${p.slug}.webp" alt="${esc(p.imageAlt)}" width="1600" height="893" loading="lazy">\n` : ''}    <div class="fecha">${fechaLarga(p.date)} · ${esc(p.category)}</div>
     <h2>${esc(p.title)}</h2>
     <p>${esc(p.description)}</p>
   </a>`).join('\n\n');
