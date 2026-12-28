@@ -340,6 +340,12 @@
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
+<!-- Franja de Año Nuevo: solo se ve del 30/12/2026 al 06/01/2027 (hora de Canarias) -->
+<div class="franja-2027" id="franja2027" hidden style="background:#20242b;color:#eef0f2;font-family:'IBM Plex Mono','SF Mono',Menlo,monospace;font-size:.8rem;text-align:center;padding:.55rem 1rem;line-height:1.4">
+  <strong style="color:#c9a06a;font-weight:600">Feliz 2027.</strong> Este es el año de tu plaza.
+  <a href="/#prueba" style="color:#c9a06a;margin-left:.4rem">Prueba gratis &rarr;</a>
+</div>
+<script>(function(){var h=new Date().toLocaleDateString("en-CA",{timeZone:"Atlantic/Canary"});if(h>="2026-12-30"&&h<="2027-01-06"){document.getElementById("franja2027").hidden=false}})();</script>
 
 <div class="navbar">
   <a href="index.html" class="brand"><img src="icono-cupo-militar.svg" alt="" width="26" height="26" class="brand-icon">CUPO MILITAR</a>
